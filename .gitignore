@@ -1,0 +1,33 @@
+# Cabal build artifacts
+dist-newstyle/
+dist/
+cabal-dev/
+*.o
+*.hi
+
+# GHC generated files
+*.dyn_o
+*.dyn_hi
+
+# Executables
+PA5
+PA5.exe
+
+# Cabal local config
+cabal.project.local
+cabal.project.local~
+
+# macOS system files
+.DS_Store
+
+# Editor files
+.vscode/
+*.swp
+*.swo
+*~
+
+# Stack files (in case)
+.stack-work/
+
+# Logs
+*.log
