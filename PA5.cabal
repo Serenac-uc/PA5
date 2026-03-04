@@ -1,0 +1,29 @@
+cabal-version:      3.0
+name:               PA5
+version:            0.1.0.0
+license:            BSD-3-Clause
+license-file:       LICENSE
+author:             Serena
+maintainer:         Serenach309@gmail.com
+build-type:         Simple
+extra-doc-files:    CHANGELOG.md
+
+common warnings
+    ghc-options: -Wall
+
+library
+    import:           warnings
+    hs-source-dirs:   src
+    exposed-modules:  Probability
+    build-depends:    base ^>=4.18.3.0
+                  ,   containers
+                  ,   array
+    default-language: Haskell2010
+
+executable PA5
+    import:           warnings
+    main-is:          Main.hs
+    hs-source-dirs:   app
+    build-depends:    base ^>=4.18.3.0
+                  ,   PA5
+    default-language: Haskell2010
